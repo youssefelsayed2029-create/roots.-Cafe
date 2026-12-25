@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROOTS | Cafe & Roastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <svg class="logo-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="6" y1="54" x2="54" y2="54" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M30 54V22" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M30 22C30 13 21 8 15 8C15 16 21 22 30 22Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M30 22C30 13 39 8 45 8C45 16 39 22 30 22Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M30 34C22 34 15 29 14 22C21 22 27 27 30 34Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M30 40C38 40 44 35 45 29C38 29 33 34 30 40Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+          <circle cx="25" cy="43" r="2.2" fill="currentColor"/>
+          <circle cx="35" cy="48" r="2.2" fill="currentColor"/>
+        </svg>
+        <span>ROOTS</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">HOME</a>
+        <a href="#story">OUR STORY</a>
+        <a href="#menu">MENU</a>
+        <a href="#roastery">ROASTERY</a>
+        <a href="#find-us">FIND US</a>
+      </nav>
+
+      <div class="nav-icons">
+        <a href="#find-us" aria-label="Location"><i class="fa-solid fa-location-dot"></i></a>
+        <button class="cart-icon-btn" id="cartToggle" aria-label="Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Crafted from the roots,<br><em>brewed for the soul.</em></h1>
+      <p>Specialty coffee, artisanal bakes, and community in every cup. Welcome to ROOTS.</p>
+      <a href="#menu" class="btn-pill">Explore Our Menu <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Our Story Section -->
+  <section class="story section-padding" id="story">
+    <div class="container story-grid">
+      <div class="story-image">
+        <img src="images/hero.jpg" alt="ROOTS Cafe Atmosphere">
+      </div>
+      <div class="story-text">
+        <span class="subtitle">OUR CRAFT</span>
+        <h2>Rooted in Quality & Passion</h2>
+        <p>
+          At ROOTS Cafe & Roastery, every cup begins with carefully sourced beans and warm hospitality. 
+          Whether you're stopping by for your morning espresso or winding down with friends in our outdoor space, 
+          we've designed a calm, welcoming sanctuary in Ismailia.
+        </p>
+        <a href="#find-us" class="link-arrow">Visit our space <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu section-padding" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">SIGNATURE DRINKS</span>
+        <h2>Explore Our Menu</h2>
+      </div>
+
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hot">Hot Coffee</button>
+        <button class="filter-btn" data-filter="iced">Iced Coffee</button>
+        <button class="filter-btn" data-filter="bakery">Bakery</button>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card" data-category="hot">
+          <div class="menu-info">
+            <h3>Classic Flat White</h3>
+            <p>Double ristretto with velvety micro-foamed milk.</p>
+            <button class="add-btn" data-name="Classic Flat White" data-price="65">+ Add to Order</button>
+          </div>
+          <span class="price">65 EGP</span>
+        </div>
+
+        <div class="menu-card" data-category="hot">
+          <div class="menu-info">
+            <h3>Spanish Latte (Hot)</h3>
+            <p>Rich espresso blended with sweetened condensed milk.</p>
+            <button class="add-btn" data-name="Spanish Latte (Hot)" data-price="75">+ Add to Order</button>
+          </div>
+          <span class="price">75 EGP</span>
+        </div>
+
+        <div class="menu-card" data-category="iced">
+          <div class="menu-info">
+            <h3>Iced Spanish Latte</h3>
+            <p>Our signature chilled espresso over ice with creamy milk.</p>
+            <button class="add-btn" data-name="Iced Spanish Latte" data-price="85">+ Add to Order</button>
+          </div>
+          <span class="price">85 EGP</span>
+        </div>
+
+        <div class="menu-card" data-category="iced">
+          <div class="menu-info">
+            <h3>Cold Brew Tonic</h3>
+            <p>18-hour slow-steeped cold brew topped with crisp tonic.</p>
+            <button class="add-btn" data-name="Cold Brew Tonic" data-price="80">+ Add to Order</button>
+          </div>
+          <span class="price">80 EGP</span>
+        </div>
+
+        <div class="menu-card" data-category="bakery">
+          <div class="menu-info">
+            <h3>Butter Croissant</h3>
+            <p>Flaky, golden French pastry baked fresh every morning.</p>
+            <button class="add-btn" data-name="Butter Croissant" data-price="55">+ Add to Order</button>
+          </div>
+          <span class="price">55 EGP</span>
+        </div>
+
+        <div class="menu-card" data-category="bakery">
+          <div class="menu-info">
+            <h3>San Sebastian Cheesecake</h3>
+            <p>Caramelized basque cheesecake with warm chocolate drizzle.</p>
+            <button class="add-btn" data-name="San Sebastian Cheesecake" data-price="95">+ Add to Order</button>
+          </div>
+          <span class="price">95 EGP</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roastery Section -->
+  <section class="roastery section-padding" id="roastery">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">SMALL BATCH</span>
+        <h2>From Our Roastery</h2>
+      </div>
+      <div class="roastery-grid">
+        <div class="roast-card">
+          <h3>Brazilian Santos</h3>
+          <p class="notes">Chocolate • Hazelnut • Smooth Body</p>
+          <span class="price">250g — 320 EGP</span>
+          <br>
+          <button class="add-btn roast-add" data-name="Brazilian Santos (250g)" data-price="320">+ Add to Cart</button>
+        </div>
+        <div class="roast-card">
+          <h3>Ethiopian Yirgacheffe</h3>
+          <p class="notes">Floral • Citrus • Bright Acidity</p>
+          <span class="price">250g — 380 EGP</span>
+          <br>
+          <button class="add-btn roast-add" data-name="Ethiopian Yirgacheffe (250g)" data-price="380">+ Add to Cart</button>
+        </div>
+        <div class="roast-card">
+          <h3>Colombian Supremo</h3>
+          <p class="notes">Caramel • Red Fruit • Balanced</p>
+          <span class="price">250g — 350 EGP</span>
+          <br>
+          <button class="add-btn roast-add" data-name="Colombian Supremo (250g)" data-price="350">+ Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Find Us / Footer -->
+  <footer class="footer section-padding" id="find-us">
+    <div class="container footer-grid">
+      <div>
+        <h3>ROOTS Cafe & Roastery</h3>
+        <p>Your daily destination for specialty coffee and calm moments in Ismailia.</p>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <p>Saturday – Wednesday: 8:00 AM – 12:00 AM</p>
+        <p>Thursday – Friday: 8:00 AM – 2:00 AM</p>
+      </div>
+      <div>
+        <h4>Find Us</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Ismailia, Egypt</p>
+        <a href="https://wa.me/201000000000" target="_blank" class="btn-pill footer-btn">
+          <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ROOTS Cafe & Roastery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button class="close-cart" id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal">0 EGP</span>
+      </div>
+      <button class="btn-pill checkout-btn" id="checkoutBtn">
+        <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
